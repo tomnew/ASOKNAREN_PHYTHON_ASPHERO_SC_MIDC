@@ -14,7 +14,10 @@ def add_book(library, title, author, publication_year=2026):
     print(f"book: {title} by {author} ({publication_year}) successfully added to the library")
 
 def remove_book(library, title):
-    print(f"Removing book: {title}")
+    for book in library:
+        if book['title'] == title:
+            library.remove(book)
+    print(f"Removed book: {title}")
 
 def search_book(library, title):
     print(f"Searching for book: {title}")
