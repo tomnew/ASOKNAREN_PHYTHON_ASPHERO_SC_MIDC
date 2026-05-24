@@ -1,0 +1,4 @@
+Name|Phone|Email|Address
+Naren|12345|naren@123|25 test rd
+rabab|8769|rabab@1234|78 chapel
+ponns|3454675877|ponns@gmail.com|1 main st, singapore
