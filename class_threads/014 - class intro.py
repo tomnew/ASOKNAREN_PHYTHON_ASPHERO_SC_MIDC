@@ -40,6 +40,9 @@ def main():
     car3 = Car("Ford", "Fiesta", 2017, "White", "Hatchback", 200)
     listofCars.append(car3)
 
+    car4 = Car("Audi", "A4", 2017, "Green", "Sedan", 200)
+    listofCars.append(car4)
+
     print("\n\n\n")
     print("List of Cars: ")
 
@@ -61,8 +64,14 @@ def main():
     car2.speedUp(5)
     car2.displayCar()
 
+    input("Press Enter to change color of car4 and speed up car4...")
 
+    car4.ChangeColor("Red")
 
+    input("Press Enter to speed up car4 by 40...")
+
+    car4.speedUp(40)
+    car4.displayCar()
 
 if __name__ == "__main__":
     main()
